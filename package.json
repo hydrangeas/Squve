@@ -19,11 +19,11 @@
     "toolbar": true
   },
   "dependencies": {
-    "jquery": "^2.1.1",
+    "jquery": "^4.0.0",
     "jquery-mobile": "^1.4.1",
     "jquery-ui": "^1.10.5",
     "json-lint": "^0.1.0",
-    "nodewebkit": "^0.9.2",
+    "nodewebkit": "^0.11.6",
     "readline": "0.0.3"
   },
   "engineStrict": true,
